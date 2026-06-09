@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ZOMA - Nuestras Propiedades</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+</head>
+<body style="margin:0;padding:0;background:#FAF6E3;font-family:Montserrat,Arial,sans-serif;color:#284239;">
+
+<div style="display:flex;align-items:center;justify-content:space-between;padding:1.2rem 2rem;background:#FAF6E3;border-bottom:1px solid #B59F78;flex-wrap:wrap;gap:12px;">
+  <div><div style="display:flex;align-items:center;gap:10px;">
+  <img src="data:image/png;base64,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" alt="ZOMA isotipo" style="height:48px;width:auto;display:block;"/>
+  <div>
+    <div style="font-family:Georgia,serif;font-size:20px;font-weight:700;color:#334B65;letter-spacing:4px;line-height:1;">ZOMA</div>
+    <div style="font-size:8px;letter-spacing:3px;color:#8C5F2A;text-transform:uppercase;font-weight:700;margin-top:2px;">Property Management</div>
+  </div>
+</div></div>
+  <a href="index.html" style="font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:9px 18px;background:transparent;color:#334B65;border:1px solid #334B65;cursor:pointer;font-weight:600;text-decoration:none;">Volver</a>
+</div>
+
+<div style="padding:3rem 2rem 2rem;border-bottom:1px solid #B59F78;text-align:center;">
+  <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#8C5F2A;font-weight:600;margin-bottom:0.6rem;">Playa del Carmen, Mexico</div>
+  <h1 style="font-family:Georgia,serif;font-size:32px;font-weight:700;color:#334B65;margin:0 0 0.8rem;">Nuestras Propiedades</h1>
+  <p style="font-size:13px;color:#4a5f52;max-width:480px;margin:0 auto;line-height:1.8;">Encontra el estudio ideal en Balam Suites o Almond Suites. Reserva directamente en Airbnb o Booking.</p>
+  <div style="display:flex;justify-content:center;gap:2rem;margin-top:1.5rem;flex-wrap:wrap;">
+    <div style="text-align:center;"><div style="font-family:Georgia,serif;font-size:28px;font-weight:700;color:#334B65;">19</div><div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#B59F78;font-weight:500;">Estudios Balam</div></div>
+    <div style="width:1px;background:#EDE8CE;"></div>
+    <div style="text-align:center;"><div style="font-family:Georgia,serif;font-size:28px;font-weight:700;color:#334B65;">9</div><div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#B59F78;font-weight:500;">Estudios Almond</div></div>
+    <div style="width:1px;background:#EDE8CE;"></div>
+    <div style="text-align:center;"><div style="font-family:Georgia,serif;font-size:28px;font-weight:700;color:#334B65;">28</div><div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#B59F78;font-weight:500;">Total anuncios</div></div>
+  </div>
+</div>
+
+<div style="padding:2.5rem 2rem;border-bottom:1px solid #B59F78;">
+  <div style="display:flex;align-items:center;gap:16px;margin-bottom:1.5rem;flex-wrap:wrap;">
+    <div style="background:#284239;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:2px;">
+      <span style="color:#B59F78;font-size:20px;">&#127968;</span>
+    </div>
+    <div>
+      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#8C5F2A;font-weight:600;margin-bottom:2px;">Balam Suites</div>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;"><div style="font-family:Georgia,serif;font-size:22px;font-weight:700;color:#334B65;">19 estudios disponibles</div><a href="balam.html" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#284239;color:#FAF6E3;font-weight:600;text-decoration:none;border-radius:2px;white-space:nowrap;">Ver pagina</a></div>
+      <div style="font-size:11px;color:#B59F78;margin-top:2px;">Calle 10 Norte entre Av. 15 y 20, Centro</div>
+    </div>
+  </div>
+  <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#003580;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><span style="display:inline-block;width:10px;height:10px;background:#003580;border-radius:50%;"></span>Booking</div>
+  <div style="border:1px solid #EDE8CE;border-radius:2px;overflow:hidden;margin-bottom:16px;"><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;"><div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div><span style="font-size:13px;color:#334B65;font-weight:500;">Reserva general Balam Suites</span></div>
+  <a href="https://www.booking.com/hotel/mx/balam-suites.es.html" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#003580;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Booking</a>
+</div></div>
+  <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#FF5A5F;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><span style="display:inline-block;width:10px;height:10px;background:#FF5A5F;border-radius:50%;"></span>Airbnb</div>
+  <div style="border:1px solid #EDE8CE;border-radius:2px;overflow:hidden;"><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577450630701964347?unique_share_id=bcce97be-e0b0-4836-989e-82952d8a572f&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Economico</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/820984712061013083?viralityEntryPoint=154&s=76&adults=1&guests=1" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Economico</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1576964826211213398?unique_share_id=85f67f16-57ff-42c6-b815-6953d0be3798&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Economico</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1576938496101648775?unique_share_id=6872e08c-b8c4-4f60-a053-54c090c97f91&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Intermedio</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/800643023282835252?unique_share_id=d6223e21-b1ab-4e9c-a302-c6ac1ce5dc65&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/821014046280014179?unique_share_id=411ea260-c444-4c21-b8d0-30164220d8e6&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 4 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577504070810706327?unique_share_id=03f43432-fde4-4b9b-b8ac-bb31ca7f9de1&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 4 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/798532134898013744?unique_share_id=6b53d57e-b59f-4bb0-ba6c-50723cf7646b&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Intermedio</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/862170816589802825?unique_share_id=6e765265-ac68-4232-9e07-1f90b2db9171&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Deluxe</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1492941604692954907?unique_share_id=3b4ba50c-e752-4d05-ad83-ee51fb6773e8&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577473381753343705?unique_share_id=78320221-29b5-43bf-98aa-49f0f6fd29c8&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577444041447792850?unique_share_id=be6cc7fe-3c35-4b10-b4ef-c45a2431f638&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Deluxe</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/800745787474311826?unique_share_id=6eb2b5ae-3eaf-40c5-b707-10ad43e6f707&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 4 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577497647134197189?unique_share_id=cf841902-c5eb-4ad9-a141-49a6a43c4203&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577467820153213042?unique_share_id=513303f5-9087-4950-8ff7-8be9454bbb12&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio King</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1577462181560117680?unique_share_id=37924ec8-5850-4868-b5df-0f75d2d83487&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Intermedio</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1576977636183826342?unique_share_id=f84a0cd1-45e8-4695-9ffa-9ce57d830dc8&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Intermedio</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1576994383841285816?unique_share_id=15f0a6cd-f035-4e15-b65b-35078d6dd9f3&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio Deluxe</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/820924029343336260?unique_share_id=09446ebb-0938-4d9a-8a2f-7427504bd9dd&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div></div>
+</div>
+
+<div style="padding:2.5rem 2rem;border-bottom:1px solid #B59F78;">
+  <div style="display:flex;align-items:center;gap:16px;margin-bottom:1.5rem;flex-wrap:wrap;">
+    <div style="background:#334B65;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:2px;">
+      <span style="color:#B59F78;font-size:20px;">&#127968;</span>
+    </div>
+    <div>
+      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#8C5F2A;font-weight:600;margin-bottom:2px;">Almond Suites</div>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;"><div style="font-family:Georgia,serif;font-size:22px;font-weight:700;color:#334B65;">9 estudios disponibles</div><a href="almond.html" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#334B65;color:#FAF6E3;font-weight:600;text-decoration:none;border-radius:2px;white-space:nowrap;">Ver pagina</a></div>
+      <div style="font-size:11px;color:#B59F78;margin-top:2px;">Calle 20 entre Calle 40 y 42, Zazil Ha</div>
+    </div>
+  </div>
+  <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#003580;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><span style="display:inline-block;width:10px;height:10px;background:#003580;border-radius:50%;"></span>Booking</div>
+  <div style="border:1px solid #EDE8CE;border-radius:2px;overflow:hidden;margin-bottom:16px;"><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;"><div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div><span style="font-size:13px;color:#334B65;font-weight:500;">Reserva general Almond Suites</span></div>
+  <a href="https://www.booking.com/hotel/mx/almond-suites.es.html" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#003580;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Booking</a>
+</div></div>
+  <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#FF5A5F;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:6px;"><span style="display:inline-block;width:10px;height:10px;background:#FF5A5F;border-radius:50%;"></span>Airbnb</div>
+  <div style="border:1px solid #EDE8CE;border-radius:2px;overflow:hidden;"><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1576814255461893140?unique_share_id=d1990a81-9525-4ec5-b21f-79a07da8f058&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 4 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1575517039212829813?unique_share_id=c0d85f93-7494-471f-9c9c-9f4c1242381b&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/46709461?unique_share_id=7cdd086d-20ca-4a35-acda-d18e99091593&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/46766876?unique_share_id=92d0ef64-02d7-439b-bdc1-53fafed4bd17&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/46710025?unique_share_id=61bf2bd8-f550-44a4-9844-d444b228052b&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/46097745?unique_share_id=558f67d6-a44b-433f-b2be-0cdee3d8b8e8&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/46722922?unique_share_id=ff7e7f63-3962-4178-86c5-0ca473213d8e&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#F5F1DC;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/1575437928713506123?unique_share_id=d5f96f44-d127-4075-b3d7-01485b06e61d&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div><div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#FAF6E3;border-bottom:1px solid #EDE8CE;flex-wrap:wrap;gap:8px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div style="width:8px;height:8px;border-radius:50%;background:#B59F78;flex-shrink:0;"></div>
+    <span style="font-size:13px;color:#334B65;font-weight:500;">Estudio 2 Pax</span>
+  </div>
+  <a href="https://www.airbnb.com.ar/rooms/615017296359815551?unique_share_id=4c7b4706-1a24-4fee-8bb6-966cab28507e&viralityEntryPoint=1&s=76" target="_blank" style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;background:#FF5A5F;color:#fff;font-weight:600;text-decoration:none;border-radius:3px;white-space:nowrap;">Ver en Airbnb</a>
+</div></div>
+</div>
+
+<div style="padding:1.4rem 2rem;display:flex;align-items:center;justify-content:space-between;background:#FAF6E3;border-top:1px solid #B59F78;flex-wrap:wrap;gap:12px;">
+  <div><div style="display:flex;align-items:center;gap:10px;">
+  <img src="data:image/png;base64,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" alt="ZOMA isotipo" style="height:48px;width:auto;display:block;"/>
+  <div>
+    <div style="font-family:Georgia,serif;font-size:20px;font-weight:700;color:#334B65;letter-spacing:4px;line-height:1;">ZOMA</div>
+    <div style="font-size:8px;letter-spacing:3px;color:#8C5F2A;text-transform:uppercase;font-weight:700;margin-top:2px;">Property Management</div>
+  </div>
+</div></div>
+  <div style="font-size:11px;color:#B59F78;">2026 ZOMA. Playa del Carmen, Mexico.</div>
+</div>
+
+</body>
+</html>
